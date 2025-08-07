@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashish Kanan Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="yo/favicon.png">
+    <script src="https://kit.fontawesome.com/3af4671a72.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav class="main-nav">
+                <!-- <img src="yo/logo_preview_1.png" alt="logo"> -->
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <h1>Hi, I'm <span>Ashish </span><br>Kanan From <span title="India">भारत</span><span class="wave"><span class="wave-hand">👋</span></span></h1>
+                <br>
+                <p>Who am <span>I?</span></p>
+                <h3 id="text-animation">I am <span id="typing"></span></h3>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- -----------about------------------- -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="yo/ashishkanan_photo.jpg" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I’m a college student juggling language and tech like a circus pro—minus the clown shoes! 🎪 I’m hooked on editing stories sharper than a pencil ✍️ and coding solutions smoother than my morning coffee ☕. Freelancing’s my playground, and I’m ready to make your projects pop with creativity and precision 🚀. Need a word-wizard 🪄, a code-conjurer 💻, or just a chat about life, tech, and bad puns over virtual coffee? Hit me up—let’s make some magic (and maybe laugh at my coding typos)! 😄 </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><Span>Copywriting</Span><br>Crafting compelling copy that grabs attention and drives action.</li>
+                            <li><Span>Web Development</Span><br>Creating dynamic, responsive websites tailored to your vision.</li>
+                            <li><Span>Machine Learning</Span><br>Developing smart models, like wine quality prediction, to solve real-world problems. </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><Span>October,2024 - December,2024</Span><br>Clearing ICPC Region 2024</li>
+                            <li><Span>July,2023 - October,2023</Span><br>Organising Team at Tech Summit'23</li>
+                            <li><Span>November,2023 - December,2023</Span><br>Data Science Internship at Bharat intern
+                            </li>
+                            <li><Span>October,2023 - December,2023</Span><br>Internship at International Model of United
+                                Nations</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><Span>B.tech (Information Technology)</Span><br>Dr. A. P. J. Abdul Kalam Technical
+                                University, Lucknow </li>
+                            <li><Span>Senior School</Span><br>DPS, Ranipur</li>
+                            <!-- <li><Span>High School</Span><br>DPS, Ranipur</li> -->
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- -----------------services------------------ -->
+
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">Skills I Offer</h1>
+            <div class="servies-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Full Stack Development</h2>
+                    <p>Building powerful, scalable web apps from scratch. I blend front-end flair and back-end strength to deliver seamless, high-performance solutions that fuel your business. From engaging user interfaces to secure, robust servers, your app will be efficient, reliable, and primed for growth.</p>
+                    <h3><a onclick="alert('That is all for now')" href="#">Learn more</a></h3>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2>Machine Learning & AI</h2>
+                    <p>Unleashing data’s potential with cutting-edge AI solutions. I craft predictive models and intelligent algorithms to boost automation, streamline processes, and deliver actionable insights. From natural language processing to image recognition, my tailored AI applications empower smarter decisions for your unique needs.</p>
+                    <h3><a onclick="alert('That is all for now')" href="#">Learn more</a></h3>
+                </div>
+                <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>Copywriting</h2>
+                    <p>I weave words into magic that captivates, converts, and elevates your brand. From scroll-stopping website copy to persuasive email campaigns and SEO-savvy product descriptions, I craft content that sparks emotion, builds trust, and drives measurable results. Let’s shape a narrative that makes your audience act—your story deserves to shine!</p>
+                    <h3><a onclick="alert('That is all for now')" href="#">Learn more</a></h3>
+                </div>
+
+            </div>
+
+
+        </div>
+    </div>
+
+    <!-- -------------portfolio-------------- -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="yo/work-1.png" alt="">
+                    <div class="layer">
+                        <h3>YouTube Clone website</h3>
+                        <p>Developed a functioning youtube clone webiste.</p>
+                        <a href="https://github.com/kananashish/YouTube-Website-Clone" target="_blank"><i
+                                class="fa-solid fa-up-right-from-square"></i></a>
+
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="yo/work-2.png" alt="">
+                    <div class="layer">
+                        <h3>Machine Learning Model</h3>
+                        <p>Built a wine quality prediction model using algorithms in machine learning.</p>
+                        <a href="https://github.com/kananashish/Wine_Quality_Prediction_System" target="_blank"><i
+                                class="fa-solid fa-up-right-from-square"></i></a>
+
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="yo/work-3.png" alt="">
+                    <div class="layer">
+                        <h3>Copywriting</h3>
+                        <p>Creating copy for products and services which convert into high sales.</p>
+                        <a onclick="alert('Adding data soon...')" href="#"><i
+                                class="fa-solid fa-up-right-from-square"></i></a>
+
+                    </div>
+                </div>
+            </div>
+            <br><br>
+            <!-- <a onclick="alert('That is all for now.')" href="#" class="btn">See more</a> -->
+        </div>
+    </div>
+
+    <!-- ------------------------contact--------------------- -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i> ashishkananconnect@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> on demand request</p>
+                    <div class="social-icons">
+                        <a target="_blank" href="https://www.facebook.com/profile.php?id=100088250977835"><i
+                                class="fa-brands fa-facebook"></i></a>
+                        <a target="_blank" href="https://x.com/kanan_ashish"><i class="fa-brands fa-twitter-square"></i></a>
+                        <a target="_blank" href="https://www.instagram.com/ashish.kanan/"><i class="fa-brands fa-instagram"></i></a>
+                        <a target="_blank" href="https://www.linkedin.com/in/ashish-kanan-159109288/"><i
+                                class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1ZcAYPZLiqQJaqTcyD82PFmKDZAR08cVw/view?usp=sharing" download class="btn btn2" target="_blank">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+
+
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © 2025 Ashish Kanan <i class="fa-solid fa-thumbs-up"></i> All Rights Reserved</p>
+        </div>
+    </div> 
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
